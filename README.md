@@ -25,17 +25,15 @@
 🧑‍🏫 **Undergraduate Researcher** under Assoc. Prof. Huai Yu (余淮) @ WHU School of Electronic Information
    - SLAM · Wheel-Legged Robot · National Innovation Program (2025 - Present)
 
-📝 **Two papers** under review @ **CVPR**
-
 💻 **Full-Stack Developer** — Proficient in C++ / Python / PyTorch / Node.js / CUDA
 
 🏅 **Awards** — National Mathematical Modeling 2nd Prize | NOI Provincial 2nd Prize | National Innovation Program Excellent Completion | 2026 WHU Scholarship & Outstanding Individual Award
 
 💡 Passionate about bridging **3D perception**, **full-stack systems**, and **autonomous driving** through deep learning.
 
-> **一句话自我介绍** — 武汉大学电子信息学院通信工程 2024 级大三本科生，在 LIESMARS（导师张红娟）从事点云补全、SLAM、激光雷达与世界模型研究并有一篇 AAAI 在投，此前在余淮副教授课题组完成"轮足机器人 OpenVINS SLAM 建图与规划"国家级重点大创并优秀结题，同时熟练掌握 C++/Python/PyTorch/Node.js/CUDA 全栈开发，曾获高教杯全国大学生数学建模竞赛二等奖、NOI 省二等奖，以及 2026 年武汉大学本科生丙等奖学金与优秀个人奖。
+> **一句话自我介绍** — 武汉大学电子信息学院通信工程 2024 级大三本科生，在 LIESMARS（导师张红娟）从事点云补全、SLAM、激光雷达与世界模型研究。此前在余淮副教授课题组完成"轮足机器人 OpenVINS SLAM 建图与规划"国家级重点大创并优秀结题，同时熟练掌握 C++/Python/PyTorch/Node.js/CUDA 全栈开发，曾获高教杯全国大学生数学建模竞赛二等奖、NOI 省二等奖，以及 2026 年武汉大学本科生丙等奖学金与优秀个人奖。
 >
-> **One-liner** — Third-year Telecommunications Engineering undergraduate at Wuhan University working on point cloud completion, SLAM, LiDAR and world models at LIESMARS (advisor: Hongjuan Zhang) with one paper under review at AAAI, previously led the nationally-funded key project on OpenVINS-based SLAM for a wheel-legged robot with Assoc. Prof. Huai Yu (excellent completion), a full-stack developer in C++/Python/PyTorch/Node.js/CUDA, and a recipient of the 2nd Prize in the National Mathematical Modeling Contest, the NOI Provincial 2nd Prize, and the 2026 WHU Third-Class Scholarship & Outstanding Individual Award.
+> **One-liner** — Third-year Telecommunications Engineering undergraduate at Wuhan University working on point cloud completion, SLAM, LiDAR and world models at LIESMARS (advisor: Hongjuan Zhang), previously led the nationally-funded key project on OpenVINS-based SLAM for a wheel-legged robot with Assoc. Prof. Huai Yu (excellent completion), a full-stack developer in C++/Python/PyTorch/Node.js/CUDA, and a recipient of the 2nd Prize in the National Mathematical Modeling Contest, the NOI Provincial 2nd Prize, and the 2026 WHU Third-Class Scholarship & Outstanding Individual Award.
 
 </td>
 <td width="30%">
@@ -95,9 +93,7 @@
 | 🏆 2026 | 🎓 National College Student Innovation Program — **National Key Project, Excellent Completion** (大创国家级重点优秀结题) — Wheel-Legged Robot SLAM with OpenVINS |
 <<<<<<< HEAD
 | 🎖️ 2026 | 🏅 **Third-Class Scholarship** & **Outstanding Individual Award**, Wuhan University (武汉大学本科生丙等奖学金 · 优秀个人奖) |
-| 🎓 2026 | 📝 Paper under review @ **AAAI** |
-=======
-| 🎓 2026 | 📝 Two papers under review @ **CVPR** |
+======
 >>>>>>> e5ae290b1b9fb7a6132431c18a8bb7e8fe9e62b3
 | 🔬 2026-03 | Research Intern @ **LIESMARS** (Advisor: Hongjuan Zhang 张红娟), Wuhan University |
 | 🥈 2025 | 📐 **2nd Prize**, National Mathematical Modeling Contest (高教杯全国数模大赛二等奖) |
