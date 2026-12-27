@@ -1,6 +1,6 @@
 <div align="center">
 
-# 👋 Hi, I'm ArbeiterKlassen
+# 👋 Hi, I'm Tien-Hsu Tsue
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&random=false&width=600&lines=Point+Cloud+Completion+%7C+SLAM;Autonomous+Driving+%7C+LiDAR+Perception;World+Models+%7C+3D+Vision;Student+%40+WHU+%7C+LIESMARS+Lab)](https://git.io/typing-svg)
 
@@ -25,7 +25,7 @@
 🧑‍🏫 **Undergraduate Researcher** under Assoc. Prof. Huai Yu (余淮) @ WHU School of Electronic Information
    - SLAM · Wheel-Legged Robot · National Innovation Program (2025 - Present)
 
-📝 **Paper** under review @ **AAAI**
+📝 **Two papers** under review @ **CVPR**
 
 💻 **Full-Stack Developer** — Proficient in C++ / Python / PyTorch / Node.js / CUDA
 
@@ -93,8 +93,12 @@
 | 🗓️ Date | 📰 News |
 |:---:|---|
 | 🏆 2026 | 🎓 National College Student Innovation Program — **National Key Project, Excellent Completion** (大创国家级重点优秀结题) — Wheel-Legged Robot SLAM with OpenVINS |
+<<<<<<< HEAD
 | 🎖️ 2026 | 🏅 **Third-Class Scholarship** & **Outstanding Individual Award**, Wuhan University (武汉大学本科生丙等奖学金 · 优秀个人奖) |
 | 🎓 2026 | 📝 Paper under review @ **AAAI** |
+=======
+| 🎓 2026 | 📝 Two papers under review @ **CVPR** |
+>>>>>>> e5ae290b1b9fb7a6132431c18a8bb7e8fe9e62b3
 | 🔬 2026-03 | Research Intern @ **LIESMARS** (Advisor: Hongjuan Zhang 张红娟), Wuhan University |
 | 🥈 2025 | 📐 **2nd Prize**, National Mathematical Modeling Contest (高教杯全国数模大赛二等奖) |
 | 🧑‍🔬 2025-09 | Research with Assoc. Prof. Huai Yu (余淮) @ WHU School of Electronic Information — SLAM · Wheel-Legged Robot (大创) |
